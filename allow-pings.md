@@ -6,5 +6,5 @@ To do:
 - Add a warn system
 
 Usage:
-**/allow-pings** views your current ping status
-**/allow-pings boolean:True/False** set your ping status
+- **/allow-pings** views your current ping status
+- **/allow-pings boolean:True/False** set your ping status
